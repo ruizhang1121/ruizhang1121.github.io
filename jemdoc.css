@@ -371,11 +371,6 @@ table.imgtable, table.imgtable td {
     max-width: 58rem;
 }
 
-.testbed-figure-compact,
-.testbed-photos {
-    max-width: 36rem;
-}
-
 .testbed-figure img {
     display: block;
     width: 100%;
@@ -387,11 +382,30 @@ table.imgtable, table.imgtable td {
     line-height: 1.4;
 }
 
+.testbed-layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1rem;
+    max-width: 50rem;
+}
+
+.testbed-schematic {
+    flex: 2 1 24rem;
+    min-width: 0;
+}
+
+.testbed-layout > figcaption {
+    flex: 0 0 100%;
+    margin-top: 0;
+}
+
 .testbed-photos {
+    flex: 1 1 13rem;
+    min-width: 0;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
     gap: 1rem;
-    margin-bottom: 1.5em;
 }
 
 .testbed-photos .testbed-figure {
