@@ -18,6 +18,9 @@ E-mail: rzhang45 \[@\] buffalo \[DOT\] edu  \n
 - PhD Openings: Prospective students are welcome to send your transcripts, CV and English test scores to my email.
 - For undergraduate internship opportunities, please reach out to me with your CV, transcripts and a brief description of your research interests.
 
+== Research Interests
+Our lab studies next-generation cross-field (near- and far-field) and cross-domain (optical and RF wireless) networking, integrated communication and sensing, communication for AI, and the use of digital twins, federated learning, and AI agents in these systems, from theory to experimental development.
+
 == Experimental Testbeds in the OWIN Lab
 
 ~~~
@@ -53,9 +56,6 @@ E-mail: rzhang45 \[@\] buffalo \[DOT\] edu  \n
   <figcaption><strong>Integrated communication and sensing testbed</strong> uses a USRP X410 and phased arrays to estimate target directions from received power.</figcaption>
 </figure>
 ~~~
-
-== Research Interests
-Our lab studies next-generation cross-field (near- and far-field) and cross-domain (optical and RF) networking, integrated communication and sensing, communication for AI, and the use of digital twins, federated learning, and AI agents in these systems, from theory to experimental development.
 
 == Honors and Awards
 - 2022 Marconi Young Scholar Award. [https://marconisociety.org/press/gregory-tanyi-and-rui-zhang-recognized-with-marconi-society-2022-young-scholar-award/ News from Marconi Society]
