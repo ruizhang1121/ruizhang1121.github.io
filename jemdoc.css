@@ -365,3 +365,35 @@ table.imgtable, table.imgtable td {
     border: none;
     text-align: left;
 }
+
+.testbed-figure {
+    margin: 0 0 1.5em;
+    max-width: 58rem;
+}
+
+.testbed-figure-compact,
+.testbed-photos {
+    max-width: 36rem;
+}
+
+.testbed-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.testbed-figure figcaption {
+    margin-top: 0.5em;
+    line-height: 1.4;
+}
+
+.testbed-photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5em;
+}
+
+.testbed-photos .testbed-figure {
+    margin: 0;
+}

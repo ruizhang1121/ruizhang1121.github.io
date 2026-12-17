@@ -27,6 +27,42 @@ Our lab's research interests are broadly in next-generation communication system
 - Federated Learning and distrbuted AI over heterogeneous networks
 - Wireless and optical wireless experiments
 
+== Experimental Testbeds
+
+~~~
+{}{raw}
+<figure class="testbed-figure">
+  <a href="images/radio-over-fiber-isac-testbed.png">
+    <img src="images/radio-over-fiber-isac-testbed.png" width="2281" height="516" loading="lazy" decoding="async"
+         alt="Schematic of a fiber and free-space optical link feeding 28 GHz phased arrays, with paths to two users and two sensing targets." />
+  </a>
+  <figcaption><strong>28 GHz Radio-over-Fiber ISAC</strong> combines 10 km of single-mode fiber, a free-space optical link, and sparse phased arrays to serve two users and sense two targets.</figcaption>
+</figure>
+<figure class="testbed-figure testbed-figure-compact">
+  <a href="images/28ghz-ofdm-sensing-testbed.png">
+    <img src="images/28ghz-ofdm-sensing-testbed.png" width="1245" height="1200" loading="lazy" decoding="async"
+         alt="Schematic of 28 GHz transmit and receive phased arrays with target echoes and offline power processing." />
+  </a>
+  <figcaption><strong>28 GHz Power-Only OFDM Sensing</strong> uses a USRP X410 and TMYTEK BBox DUO phased arrays to estimate target directions from received power.</figcaption>
+</figure>
+<div class="testbed-photos">
+  <figure class="testbed-figure">
+    <a href="images/28ghz-phased-array-mounting.jpg">
+      <img src="images/28ghz-phased-array-mounting.jpg" width="1226" height="919" loading="lazy" decoding="async"
+           alt="Close-up of the upright transmit phased-array panel beside the receive panel, which is rotated 90 degrees." />
+    </a>
+    <figcaption>Transmit and receive panel mounting</figcaption>
+  </figure>
+  <figure class="testbed-figure">
+    <a href="images/28ghz-indoor-sensing-scene.jpg">
+      <img src="images/28ghz-indoor-sensing-scene.jpg" width="1200" height="900" loading="lazy" decoding="async"
+           alt="Antenna array in the foreground with two labeled targets across the lab." />
+    </a>
+    <figcaption>Indoor sensing scene with two targets</figcaption>
+  </figure>
+</div>
+~~~
+
 == Honors and Awards
 - 2022 Marconi Young Scholar Award. [https://marconisociety.org/press/gregory-tanyi-and-rui-zhang-recognized-with-marconi-society-2022-young-scholar-award/ News from Marconi Society]
 - Top scored Paper in Optical Fiber Communications Conference 2022.
